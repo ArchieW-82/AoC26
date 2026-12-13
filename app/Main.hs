@@ -1,0 +1,13 @@
+module Main (main) where
+import qualified Day1 as Day1
+import qualified Day2 as Day2
+import qualified Day3 as Day3
+
+main :: IO ()
+main = do
+  input1 <- readFile "./inp/day1.in"
+  print $ Day1.run input1
+  input2 <- readFile "./inp/day2.in"
+  print $ Day2.run input2
+  input3 <- readFile "./inp/day3.in"
+  print $ Day3.run input3
