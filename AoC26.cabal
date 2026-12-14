@@ -60,7 +60,8 @@ library
     -- Modules exported by the library.
     exposed-modules:  Day1,
                       Day2,
-                      Day3
+                      Day3,
+                      Day10
 
     -- Modules included in this library but not exported.
     -- other-modules:
@@ -69,7 +70,7 @@ library
     -- other-extensions:
 
     -- Other library packages from which modules are imported.
-    build-depends:    base ^>=4.20.2.0, containers
+    build-depends:    base ^>=4.20.2.0, containers, split, search-algorithms ^>=0.3.5
 
     -- Directories containing source files.
     hs-source-dirs:   src

@@ -30,6 +30,26 @@
   (major1) == 0 && (major2) <  7 || \
   (major1) == 0 && (major2) == 7 && (minor) <= 0)
 #endif /* MIN_VERSION_containers */
+/* package search-algorithms-0.3.5 */
+#ifndef VERSION_search_algorithms
+#define VERSION_search_algorithms "0.3.5"
+#endif /* VERSION_search_algorithms */
+#ifndef MIN_VERSION_search_algorithms
+#define MIN_VERSION_search_algorithms(major1,major2,minor) (\
+  (major1) <  0 || \
+  (major1) == 0 && (major2) <  3 || \
+  (major1) == 0 && (major2) == 3 && (minor) <= 5)
+#endif /* MIN_VERSION_search_algorithms */
+/* package split-0.2.5.1 */
+#ifndef VERSION_split
+#define VERSION_split "0.2.5.1"
+#endif /* VERSION_split */
+#ifndef MIN_VERSION_split
+#define MIN_VERSION_split(major1,major2,minor) (\
+  (major1) <  0 || \
+  (major1) == 0 && (major2) <  2 || \
+  (major1) == 0 && (major2) == 2 && (minor) <= 5)
+#endif /* MIN_VERSION_split */
 
 /* tool gcc-14.0.6 */
 #ifndef TOOL_VERSION_gcc
